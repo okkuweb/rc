@@ -166,6 +166,7 @@ mode "resize" {
 bindsym $mod+r mode "resize"
 
 ### Window Rules
+for_window [app_id="^org\.kde\.kdeconnect\.app$"] border normal 2
 for_window [title=".*Ground Gives Way.*"] floating enable
 for_window [title=".*Dungeon Crawl Stone Soup.*"] floating enable
 for_window [window_role="pop-up"] floating enable

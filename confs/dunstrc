@@ -164,3 +164,16 @@
 [ignore_keymapper_history]
     appname = "keymapper"
     history_ignore = yes
+
+# Hide KDE Connect notifications unless a later rule explicitly allows them.
+[hide_kdeconnect]
+    appname = "KDE Connect*"
+    skip_display = yes
+    history_ignore = yes
+
+# Only show LINE notifications forwarded by KDE Connect.
+[allow_kdeconnect_line]
+    appname = "KDE Connect*"
+    summary = "LINE"
+    skip_display = no
+    history_ignore = no
