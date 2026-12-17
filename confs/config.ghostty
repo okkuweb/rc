@@ -16,6 +16,10 @@ cursor-style-blink = false
 keybind = global:alt+c=toggle_quick_terminal
 keybind = global:F11=toggle_fullscreen
 keybind = ctrl+enter=unbind
+keybind = ctrl+alt+h=goto_split:left
+keybind = ctrl+alt+j=goto_split:down
+keybind = ctrl+alt+k=goto_split:up
+keybind = ctrl+alt+l=goto_split:right
 quick-terminal-size = 100%,100%
 quit-after-last-window-closed=false
 gtk-custom-css = tab-style.css

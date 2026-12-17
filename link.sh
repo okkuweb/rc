@@ -18,6 +18,7 @@ mkdir -p ~/.local/bin
 mkdir -p ~/.config/nvim
 mkdir -p ~/.config/xremap/
 mkdir -p ~/.config/ghostty/
+mkdir -p ~/.config/fcitx5/conf
 mkdir -p ~/.config/ghostty-roguelike/ghostty
 mkdir -p ~/.config/nvim/after/plugin
 mkdir -p ~/.config/dunst
@@ -63,6 +64,7 @@ ln -sfv `pwd`/confs/xremap.yml ~/.config/xremap/config.yml
 ln -sfv `pwd`/confs/nvimrc.lua ~/.config/nvim/init.lua
 ln -sfv `pwd`/confs/nvimrc.lua ~/.nvimrc.lua
 ln -sfv `pwd`/confs/config.ghostty ~/.config/ghostty/
+ln -sfv "$(pwd)/confs/fcitx5-keyboard.conf" ~/.config/fcitx5/conf/keyboard.conf
 ln -sfv `pwd`/confs/tab-style.css ~/.config/ghostty/
 ln -sfv `pwd`/confs/tab-style.css ~/.config/ghostty-roguelike/ghostty/
 ln -sfv `pwd`/confs/rl-config.ghostty ~/.config/ghostty-roguelike/ghostty/config.ghostty

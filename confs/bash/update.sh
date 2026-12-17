@@ -100,6 +100,11 @@ if command -v brew >/dev/null 2>&1; then
   brew update && brew upgrade --no-ask
   echo "======== Updated brew packages ========"
 fi
+if command -v npm >/dev/null 2>&1; then
+  echo "======== Updating global npm packages ========"
+  npm update -g
+  echo "======== Updated global npm packages ========"
+fi
 
 find_update_repos() {
   local fd_name fd_command
